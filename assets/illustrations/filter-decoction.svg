@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" role="img" aria-labelledby="filterDecoctionTitle">
+  <title id="filterDecoctionTitle">Traditional South Indian brass filter coffee percolator and coffee beans</title>
+  <!-- Background Diamond Badge -->
+  <polygon points="180,18 330,150 180,282 30,150" fill="#DDA72C" stroke="#352018" stroke-width="5"/>
+  <!-- Brass Percolator Lower Chamber -->
+  <path d="M126 164 L138 242 C140 250, 220 250, 222 242 L234 164 Z" fill="#F4E4BE" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Brass Percolator Upper Chamber -->
+  <path d="M122 86 L130 164 L230 164 L238 86 Z" fill="#FAF2DC" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Decorative Rim & Band -->
+  <ellipse cx="180" cy="164" rx="54" ry="10" fill="#A32926" stroke="#352018" stroke-width="4.5"/>
+  <!-- Handle -->
+  <path d="M236 106 C268 106, 268 152, 232 152" stroke="#352018" stroke-width="6" stroke-linecap="round"/>
+  <!-- Domed Lid & Knob -->
+  <path d="M118 86 C126 56, 234 56, 242 86 Z" fill="#DDA72C" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <circle cx="180" cy="52" r="10" fill="#A32926" stroke="#352018" stroke-width="4.5"/>
+  <!-- Drip Indicator Stripes -->
+  <path d="M146 104 L150 148" stroke="#DDA72C" stroke-width="7" stroke-linecap="round"/>
+  <path d="M150 182 L156 232" stroke="#DDA72C" stroke-width="7" stroke-linecap="round"/>
+  <!-- Coffee Beans -->
+  <g transform="translate(88 224) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="14" ry="9" fill="#352018"/>
+    <path d="M-9 0 C-3 -3, 3 3, 9 0" stroke="#F4E4BE" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(274 218) rotate(22)">
+    <ellipse cx="0" cy="0" rx="14" ry="9" fill="#352018"/>
+    <path d="M-9 0 C-3 -3, 3 3, 9 0" stroke="#F4E4BE" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

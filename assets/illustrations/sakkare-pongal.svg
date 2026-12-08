@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" role="img" aria-labelledby="sweetsTitle">
+  <title id="sweetsTitle">Traditional South Indian sweets Sakkare Pongal and Carrot Halwa in brass bowls</title>
+  <!-- Background Circle -->
+  <circle cx="180" cy="150" r="126" fill="#264B37" stroke="#352018" stroke-width="5"/>
+  <!-- Brass Bowl -->
+  <path d="M72 152 C74 226, 118 250, 180 250 C242 250, 286 226, 288 152 Z" fill="#DDA72C" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Sweet Mound (Jaggery & Ghee Pongal / Halwa) -->
+  <path d="M84 152 C92 104, 134 86, 180 86 C226 86, 268 104, 276 152 Z" fill="#A32926" stroke="#352018" stroke-width="5"/>
+  <path d="M118 142 C128 110, 158 98, 198 104" stroke="#DDA72C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bowl Rim -->
+  <ellipse cx="180" cy="152" rx="108" ry="18" fill="none" stroke="#352018" stroke-width="5.5"/>
+  <!-- Roasted Cashews & Raisins on Top -->
+  <path d="M150 118 C142 110, 154 100, 164 108" stroke="#FAF2DC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M204 122 C214 114, 224 124, 214 134" stroke="#FAF2DC" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="182" cy="112" r="6" fill="#352018"/>
+  <circle cx="170" cy="130" r="5" fill="#DDA72C" stroke="#352018" stroke-width="2"/>
+  <!-- Base Foot -->
+  <rect x="134" y="246" width="92" height="16" rx="4" fill="#F4E4BE" stroke="#352018" stroke-width="5"/>
+  <!-- Accent Stars -->
+  <path d="M78 82 L82 92 L92 96 L82 100 L78 110 L74 100 L64 96 L74 92 Z" fill="#F4E4BE" stroke="#352018" stroke-width="2.5"/>
+  <path d="M284 78 L288 88 L298 92 L288 96 L284 106 L280 96 L270 92 L280 88 Z" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+</svg>

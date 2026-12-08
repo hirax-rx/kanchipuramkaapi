@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" role="img" aria-labelledby="dosaPlatterTitle">
+  <title id="dosaPlatterTitle">Crisp South Indian roast dosa on stainless steel platter with chutneys and sambar</title>
+  <!-- Steel Plate -->
+  <circle cx="180" cy="154" r="126" fill="#FAF2DC" stroke="#352018" stroke-width="5.5"/>
+  <circle cx="180" cy="154" r="110" fill="#F4E4BE" stroke="#352018" stroke-width="3"/>
+  <!-- Crisp Golden Cone Dosa -->
+  <path d="M58 190 L282 106 C294 128, 286 168, 260 194 L78 232 C54 226, 48 206, 58 190 Z" fill="#DDA72C" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M74 196 L262 132" stroke="#352018" stroke-width="4" stroke-linecap="round"/>
+  <path d="M98 210 L250 162" stroke="#A32926" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Chutneys & Sambar Katoris -->
+  <circle cx="122" cy="108" r="30" fill="#FAF2DC" stroke="#352018" stroke-width="4.5"/>
+  <circle cx="122" cy="108" r="22" fill="#264B37" stroke="#352018" stroke-width="3"/>
+  <circle cx="192" cy="96" r="28" fill="#FAF2DC" stroke="#352018" stroke-width="4.5"/>
+  <circle cx="192" cy="96" r="20" fill="#A32926" stroke="#352018" stroke-width="3"/>
+  <circle cx="256" cy="218" r="30" fill="#FAF2DC" stroke="#352018" stroke-width="4.5"/>
+  <circle cx="256" cy="218" r="22" fill="#DDA72C" stroke="#352018" stroke-width="3"/>
+  <circle cx="250" cy="212" r="4" fill="#A32926"/>
+</svg>

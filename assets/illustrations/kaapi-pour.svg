@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" fill="none" role="img" aria-labelledby="kaapiPourTitle">
+  <title id="kaapiPourTitle">South Indian stainless steel tumbler and dabara with filter coffee being poured</title>
+  <!-- Retro Starburst Halo Behind Pour -->
+  <g opacity="0.95">
+    <path d="M260 36 L278 96 L334 62 L322 124 L386 118 L348 168 L410 192 L352 220 L398 270 L334 268 L352 328 L294 298 L280 358 L244 304 L204 352 L198 290 L138 314 L164 256 L104 250 L154 206 L102 172 L166 156 L136 100 L198 114 L196 50 L242 92 Z" fill="#DDA72C" stroke="#352018" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Movement / Action Lines -->
+  <g stroke="#F4E4BE" stroke-width="4" stroke-linecap="round">
+    <path d="M84 128 C98 112, 118 104, 134 106"/>
+    <path d="M72 152 C88 142, 102 138, 116 140"/>
+    <path d="M402 414 C422 404, 434 392, 442 374"/>
+    <path d="M418 432 C434 424, 444 414, 452 400"/>
+  </g>
+
+  <!-- Upper Steel Tumbler (Tilted Pouring Position) -->
+  <g transform="translate(275 86) rotate(42)">
+    <!-- Coffee inside tilted lip -->
+    <ellipse cx="48" cy="14" rx="44" ry="12" fill="#352018" stroke="#352018" stroke-width="4"/>
+    <!-- Tumbler Body -->
+    <path d="M6 16 L18 134 C20 144, 76 144, 78 134 L90 16 Z" fill="#F4E4BE" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Screen-print Shading Stripes -->
+    <path d="M22 28 L30 128" stroke="#DDA72C" stroke-width="7" stroke-linecap="round"/>
+    <path d="M66 26 L60 128" stroke="#352018" stroke-width="4" stroke-linecap="round" opacity="0.28"/>
+    <!-- Rolled Rim -->
+    <ellipse cx="48" cy="16" rx="46" ry="13" fill="#FAF2DC" stroke="#352018" stroke-width="6"/>
+    <ellipse cx="48" cy="16" rx="34" ry="8" fill="#5A3728" stroke="#352018" stroke-width="3"/>
+    <!-- Decorative Band -->
+    <path d="M12 48 Q48 58 84 48" stroke="#352018" stroke-width="4" fill="none"/>
+    <path d="M15 62 Q48 72 81 62" stroke="#A32926" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Pouring Filter Kaapi Arc Stream -->
+  <path d="M294 148 C252 178, 224 242, 226 346 L246 346 C244 252, 266 196, 304 158 Z" fill="#352018"/>
+  <path d="M297 152 C260 182, 232 246, 233 344" stroke="#DDA72C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M300 156 C270 186, 241 248, 240 344" stroke="#F4E4BE" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 12"/>
+
+  <!-- Froth Splashes & Droplets -->
+  <g fill="#F4E4BE" stroke="#352018" stroke-width="3.5">
+    <circle cx="192" cy="318" r="8"/>
+    <circle cx="272" cy="308" r="6"/>
+    <circle cx="288" cy="326" r="5"/>
+    <path d="M178 336 C168 326, 158 334, 168 344 C174 348, 182 342, 178 336 Z"/>
+  </g>
+
+  <!-- Lower Dabara Bowl & Tumbler Base -->
+  <g transform="translate(114 316)">
+    <!-- Froth Mound -->
+    <path d="M44 52 C48 30, 74 20, 96 28 C114 14, 146 18, 160 34 C180 28, 198 38, 198 56 Z" fill="#FAF2DC" stroke="#352018" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Bubble Details on Froth -->
+    <circle cx="88" cy="40" r="5" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+    <circle cx="122" cy="34" r="7" fill="#F4E4BE" stroke="#352018" stroke-width="2.5"/>
+    <circle cx="152" cy="43" r="4.5" fill="#DDA72C" stroke="#352018" stroke-width="2.5"/>
+
+    <!-- Tumbler Resting Inside Dabara -->
+    <path d="M46 56 L62 154 L180 154 L196 56 Z" fill="#F4E4BE" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M62 66 L74 144" stroke="#DDA72C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M174 66 L166 144" stroke="#352018" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+    <!-- Tumbler Rim -->
+    <ellipse cx="121" cy="56" rx="79" ry="15" fill="none" stroke="#352018" stroke-width="6"/>
+    <!-- Dabara Wide Bowl -->
+    <path d="M10 112 C12 184, 54 208, 121 208 C188 208, 230 184, 232 112 Z" fill="#FAF2DC" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Dabara Flared Lip -->
+    <path d="M4 112 C4 128, 56 140, 121 140 C186 140, 238 128, 238 112 C238 102, 224 98, 206 96 L198 112 C194 120, 164 126, 121 126 C78 126, 48 120, 44 112 L36 96 C18 98, 4 102, 4 112 Z" fill="#F4E4BE" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Dabara Decorative Base & Stripes -->
+    <path d="M32 152 Q121 172 210 152" stroke="#A32926" stroke-width="6" fill="none"/>
+    <path d="M52 178 Q121 194 190 178" stroke="#264B37" stroke-width="5" fill="none"/>
+    <rect x="76" y="204" width="90" height="14" rx="4" fill="#DDA72C" stroke="#352018" stroke-width="5"/>
+  </g>
+
+  <!-- Floating Roasted Coffee Beans & Retro 4-Point Stars -->
+  <g>
+    <!-- Bean 1 -->
+    <g transform="translate(88 286) rotate(-24)">
+      <ellipse cx="0" cy="0" rx="16" ry="11" fill="#352018" stroke="#F4E4BE" stroke-width="3"/>
+      <path d="M-11 0 C-3 -4, 3 4, 11 0" stroke="#DDA72C" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Bean 2 -->
+    <g transform="translate(426 266) rotate(28)">
+      <ellipse cx="0" cy="0" rx="15" ry="10" fill="#352018" stroke="#F4E4BE" stroke-width="3"/>
+      <path d="M-10 0 C-3 -4, 3 4, 10 0" stroke="#DDA72C" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Bean 3 -->
+    <g transform="translate(396 124) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="13" ry="9" fill="#352018" stroke="#F4E4BE" stroke-width="2.5"/>
+      <path d="M-8 0 C-2 -3, 2 3, 8 0" stroke="#DDA72C" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Stars -->
+    <path d="M126 74 L132 90 L148 96 L132 102 L126 118 L120 102 L104 96 L120 90 Z" fill="#F4E4BE" stroke="#352018" stroke-width="3"/>
+    <path d="M438 176 L443 188 L455 193 L443 198 L438 210 L433 198 L421 193 L433 188 Z" fill="#DDA72C" stroke="#352018" stroke-width="3"/>
+    <path d="M84 416 L89 428 L101 433 L89 438 L84 450 L79 438 L67 433 L79 428 Z" fill="#DDA72C" stroke="#352018" stroke-width="3"/>
+  </g>
+</svg>

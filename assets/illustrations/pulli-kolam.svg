@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" fill="none" role="img" aria-labelledby="kolamTitle">
+  <title id="kolamTitle">Traditional Tamil pulli kolam geometric pattern</title>
+  <!-- Outer Looping Kolam Line (Kambi Kolam) -->
+  <g stroke="#352018" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Interlaced 8-Petal Diamond Kolam Path -->
+    <path d="M130 22 C164 22, 164 76, 130 76 C96 76, 96 22, 130 22 Z"/>
+    <path d="M130 184 C164 184, 164 238, 130 238 C96 238, 96 184, 130 184 Z"/>
+    <path d="M22 130 C22 96, 76 96, 76 130 C76 164, 22 164, 22 130 Z"/>
+    <path d="M184 130 C184 96, 238 96, 238 130 C238 164, 184 164, 184 130 Z"/>
+    <!-- Continuous Woven Loop -->
+    <path d="M76 48 C102 48, 102 76, 130 76 C158 76, 158 48, 184 48 C212 48, 212 102, 184 130 C158 158, 212 158, 212 184 C212 212, 158 212, 130 184 C102 158, 102 212, 76 212 C48 212, 48 158, 76 130 C102 102, 48 102, 48 76 C48 48, 48 48, 76 48 Z" stroke="#A32926" stroke-width="5.5"/>
+    <!-- Inner Lotus Diamond -->
+    <path d="M130 76 L184 130 L130 184 L76 130 Z" stroke="#DDA72C" stroke-width="5"/>
+    <circle cx="130" cy="130" r="24" stroke="#264B37" stroke-width="5"/>
+  </g>
+  <!-- Pulli (Symmetrical Dot Grid) -->
+  <g fill="#352018">
+    <circle cx="130" cy="48" r="5"/>
+    <circle cx="76" cy="76" r="5"/>
+    <circle cx="130" cy="102" r="5"/>
+    <circle cx="184" cy="76" r="5"/>
+    <circle cx="48" cy="130" r="5"/>
+    <circle cx="102" cy="130" r="5"/>
+    <circle cx="130" cy="130" r="6" fill="#A32926"/>
+    <circle cx="158" cy="130" r="5"/>
+    <circle cx="212" cy="130" r="5"/>
+    <circle cx="76" cy="184" r="5"/>
+    <circle cx="130" cy="158" r="5"/>
+    <circle cx="184" cy="184" r="5"/>
+    <circle cx="130" cy="212" r="5"/>
+  </g>
+</svg>

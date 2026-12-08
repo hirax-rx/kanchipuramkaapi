@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 560" fill="none" role="img" aria-labelledby="tamilServerTitle">
+  <title id="tamilServerTitle">Friendly Tamil coffee-house server in traditional veshti holding a steaming tumbler of filter kaapi</title>
+  <!-- Retro Poster Arch Frame Behind Server -->
+  <path d="M48 524 L48 224 C48 112, 128 34, 230 34 C332 34, 412 112, 412 224 L412 524 Z" fill="#DDA72C" stroke="#352018" stroke-width="6"/>
+  <path d="M68 508 L68 228 C68 128, 138 56, 230 56 C322 56, 392 128, 392 228 L392 508 Z" fill="#F4E4BE" stroke="#352018" stroke-width="4" stroke-dasharray="10 8"/>
+
+  <!-- Decorative Sunburst Rays Inside Arch -->
+  <g stroke="#DDA72C" stroke-width="4" opacity="0.65">
+    <line x1="230" y1="68" x2="230" y2="112"/>
+    <line x1="142" y1="98" x2="168" y2="134"/>
+    <line x1="318" y1="98" x2="292" y2="134"/>
+    <line x1="94" y1="170" x2="134" y2="186"/>
+    <line x1="366" y1="170" x2="326" y2="186"/>
+  </g>
+
+  <!-- Traditional Veshti (Lower Garment) with Kanchipuram Kara Border -->
+  <path d="M148 334 L312 334 L328 516 L132 516 Z" fill="#FAF2DC" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Veshti Vertical Center Pleats -->
+  <path d="M230 334 L230 516" stroke="#352018" stroke-width="4"/>
+  <path d="M214 334 L208 516" stroke="#352018" stroke-width="2.5" opacity="0.4"/>
+  <path d="M246 334 L252 516" stroke="#352018" stroke-width="2.5" opacity="0.4"/>
+  <!-- Kanchipuram Silk Border on Veshti Hem -->
+  <rect x="134" y="476" width="192" height="22" fill="#A32926" stroke="#352018" stroke-width="4"/>
+  <rect x="135" y="466" width="190" height="10" fill="#DDA72C" stroke="#352018" stroke-width="3.5"/>
+  <path d="M144 487 L154 479 L164 487 L174 479 L184 487 L194 479 L204 487 L214 479 L224 487 L234 479 L244 487 L254 479 L264 487 L274 479 L284 487 L294 479 L304 487 L314 479 L322 487" stroke="#DDA72C" stroke-width="3" fill="none"/>
+
+  <!-- Sandals / Feet -->
+  <path d="M158 516 L202 516 C206 530, 154 530, 158 516 Z" fill="#352018"/>
+  <path d="M258 516 L302 516 C306 530, 254 530, 258 516 Z" fill="#352018"/>
+
+  <!-- Traditional Cotton Shirt & Angavastram (Shoulder Cloth) -->
+  <path d="M140 220 C148 198, 184 190, 230 190 C276 190, 312 198, 320 220 L338 286 L296 296 L304 340 L156 340 L164 296 L122 286 Z" fill="#DDA72C" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Shirt Placket & Buttons -->
+  <line x1="230" y1="202" x2="230" y2="338" stroke="#352018" stroke-width="4"/>
+  <circle cx="230" cy="236" r="4" fill="#352018"/>
+  <circle cx="230" cy="268" r="4" fill="#352018"/>
+  <circle cx="230" cy="300" r="4" fill="#352018"/>
+  <!-- Pocket -->
+  <path d="M256 244 H288 V276 C288 282, 256 282, 256 276 Z" fill="#F4E4BE" stroke="#352018" stroke-width="3.5"/>
+
+  <!-- Folded Angavastram Over Left Shoulder -->
+  <path d="M158 196 L194 192 L182 342 L144 338 Z" fill="#FAF2DC" stroke="#352018" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="154" y1="322" x2="180" y2="324" stroke="#A32926" stroke-width="6"/>
+  <line x1="156" y1="312" x2="182" y2="314" stroke="#DDA72C" stroke-width="4"/>
+
+  <!-- Right Arm Raised Serving Filter Kaapi -->
+  <path d="M312 228 L352 248 L368 188 L392 194 L374 276 C370 288, 356 292, 344 286 L304 268 Z" fill="#A6653E" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Serving Hand -->
+  <circle cx="380" cy="186" r="15" fill="#A6653E" stroke="#352018" stroke-width="5"/>
+
+  <!-- Left Arm Holding Tray / Resting Warmly -->
+  <path d="M138 232 L106 282 L138 308 L158 290 L134 274 L156 244 Z" fill="#A6653E" stroke="#352018" stroke-width="5.5" stroke-linejoin="round"/>
+  <circle cx="152" cy="302" r="14" fill="#A6653E" stroke="#352018" stroke-width="5"/>
+
+  <!-- Stainless Steel Serving Tray & Kaapi Tumbler/Dabara -->
+  <ellipse cx="380" cy="176" rx="48" ry="11" fill="#F4E4BE" stroke="#352018" stroke-width="5"/>
+  <!-- Dabara & Tumbler on Tray -->
+  <path d="M352 152 L358 176 L402 176 L408 152 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M362 118 L367 156 L393 156 L398 118 Z" fill="#F4E4BE" stroke="#352018" stroke-width="4.5" stroke-linejoin="round"/>
+  <ellipse cx="380" cy="118" rx="18" ry="6" fill="#FAF2DC" stroke="#352018" stroke-width="4"/>
+  <!-- Steam Swirls Above Served Cup -->
+  <path d="M372 106 C364 94, 380 84, 372 72" stroke="#A32926" stroke-width="4" stroke-linecap="round"/>
+  <path d="M388 104 C382 92, 396 82, 388 68" stroke="#352018" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Neck & Collar -->
+  <rect x="210" y="168" width="40" height="28" rx="10" fill="#A6653E" stroke="#352018" stroke-width="5"/>
+  <path d="M196 192 L230 210 L264 192 L248 184 L230 194 L212 184 Z" fill="#FAF2DC" stroke="#352018" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Head & Expressive Tamil Features -->
+  <path d="M184 118 C184 82, 276 82, 276 118 C276 154, 256 178, 230 178 C204 178, 184 154, 184 118 Z" fill="#A6653E" stroke="#352018" stroke-width="6"/>
+  <!-- Hair -->
+  <path d="M180 122 C176 86, 202 64, 234 64 C266 64, 284 88, 278 122 C268 104, 248 96, 230 96 C210 96, 192 104, 180 122 Z" fill="#352018" stroke="#352018" stroke-width="4"/>
+  <!-- Ears -->
+  <circle cx="180" cy="134" r="9" fill="#A6653E" stroke="#352018" stroke-width="4.5"/>
+  <circle cx="280" cy="134" r="9" fill="#A6653E" stroke="#352018" stroke-width="4.5"/>
+  <!-- Vibhuti & Kumkum Tilak -->
+  <line x1="216" y1="106" x2="244" y2="106" stroke="#FAF2DC" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="218" y1="112" x2="242" y2="112" stroke="#FAF2DC" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="230" cy="116" r="4" fill="#A32926"/>
+  <!-- Eyebrows & Friendly Eyes -->
+  <path d="M198 124 Q208 118 218 124" stroke="#352018" stroke-width="4" stroke-linecap="round"/>
+  <path d="M242 124 Q252 118 262 124" stroke="#352018" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="208" cy="132" r="4.5" fill="#352018"/>
+  <circle cx="252" cy="132" r="4.5" fill="#352018"/>
+  <!-- Nose -->
+  <path d="M230 128 L226 144 L235 146" stroke="#352018" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Expressive Curled Handlebar Moustache -->
+  <path d="M230 148 C216 144, 202 154, 194 148 C202 162, 220 158, 230 153 C240 158, 258 162, 266 148 C258 154, 244 144, 230 148 Z" fill="#352018"/>
+  <!-- Warm Smile -->
+  <path d="M214 159 Q230 170 246 159" stroke="#FAF2DC" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Retro Accent Stars -->
+  <path d="M98 92 L103 104 L115 109 L103 114 L98 126 L93 114 L81 109 L93 104 Z" fill="#F4E4BE" stroke="#352018" stroke-width="3"/>
+  <path d="M368 358 L373 370 L385 375 L373 380 L368 392 L363 380 L351 375 L363 370 Z" fill="#A32926" stroke="#352018" stroke-width="3"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36" fill="none">
+  <!-- Repeating Kanchipuram Silk Saree Temple (Korvai) Border -->
+  <rect width="120" height="36" fill="#352018"/>
+  <!-- Upper Zari Line -->
+  <rect y="3" width="120" height="3" fill="#DDA72C"/>
+  <!-- Temple Triangles -->
+  <path d="M0 30 L15 10 L30 30 L45 10 L60 30 L75 10 L90 30 L105 10 L120 30 Z" fill="#DDA72C"/>
+  <!-- Rudraksham / Kumkum Diamond Motifs -->
+  <polygon points="15,18 20,24 15,30 10,24" fill="#A32926"/>
+  <polygon points="45,18 50,24 45,30 40,24" fill="#A32926"/>
+  <polygon points="75,18 80,24 75,30 70,24" fill="#A32926"/>
+  <polygon points="105,18 110,24 105,30 100,24" fill="#A32926"/>
+  <!-- Bottom Zari Line -->
+  <rect y="31" width="120" height="3" fill="#F4E4BE"/>
+</svg>

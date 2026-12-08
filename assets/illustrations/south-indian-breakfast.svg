@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" role="img" aria-labelledby="breakfastTitle">
+  <title id="breakfastTitle">South Indian breakfast on a banana leaf with ghee podi idli, crisp dosa, vada, sambar and chutneys</title>
+  <!-- Banana Leaf Base -->
+  <path d="M36 226 C36 112, 136 52, 314 52 C432 52, 514 102, 526 196 C512 296, 424 352, 286 352 C136 352, 36 306, 36 226 Z" fill="#264B37" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Banana Leaf Center Midrib & Veins -->
+  <path d="M40 218 C176 202, 344 196, 522 198" stroke="#DDA72C" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#352018" stroke-width="3" opacity="0.35">
+    <path d="M134 208 C144 148, 174 96, 206 64"/>
+    <path d="M224 202 C234 144, 260 94, 294 60"/>
+    <path d="M324 198 C334 148, 360 98, 392 68"/>
+    <path d="M142 214 C152 272, 178 318, 212 344"/>
+    <path d="M236 206 C246 268, 272 316, 304 344"/>
+    <path d="M338 202 C348 264, 372 308, 404 334"/>
+  </g>
+
+  <!-- Crisp Conical Roast Dosa (Right Side) -->
+  <g transform="translate(274 114)">
+    <path d="M16 144 L212 68 C222 86, 218 118, 200 144 L34 192 C10 184, 4 160, 16 144 Z" fill="#DDA72C" stroke="#352018" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Roasted Crispy Texture & Fold -->
+    <path d="M28 148 L194 94" stroke="#352018" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 164 L182 122" stroke="#A32926" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="110" cy="134" r="5" fill="#352018" opacity="0.35"/>
+    <circle cx="152" cy="118" r="4" fill="#352018" opacity="0.35"/>
+    <circle cx="84" cy="152" r="4" fill="#352018" opacity="0.35"/>
+  </g>
+
+  <!-- Ghee Podi Button Idlis (Left Center) -->
+  <g>
+    <!-- Idli 1 -->
+    <ellipse cx="144" cy="242" rx="44" ry="28" fill="#FAF2DC" stroke="#352018" stroke-width="5"/>
+    <ellipse cx="144" cy="238" rx="30" ry="16" fill="#F4E4BE"/>
+    <!-- Podi Sprinkle -->
+    <circle cx="136" cy="234" r="3.5" fill="#A32926"/>
+    <circle cx="152" cy="242" r="4" fill="#A32926"/>
+    <circle cx="144" cy="228" r="3" fill="#A32926"/>
+    <circle cx="128" cy="244" r="3" fill="#DDA72C"/>
+
+    <!-- Idli 2 -->
+    <ellipse cx="212" cy="264" rx="44" ry="28" fill="#FAF2DC" stroke="#352018" stroke-width="5"/>
+    <ellipse cx="212" cy="260" rx="30" ry="16" fill="#F4E4BE"/>
+    <circle cx="204" cy="256" r="3.5" fill="#A32926"/>
+    <circle cx="220" cy="264" r="4" fill="#A32926"/>
+    <circle cx="212" cy="248" r="3" fill="#A32926"/>
+    <circle cx="198" cy="266" r="3" fill="#DDA72C"/>
+
+    <!-- Medu Vada -->
+    <ellipse cx="160" cy="296" rx="38" ry="24" fill="#DDA72C" stroke="#352018" stroke-width="5"/>
+    <ellipse cx="160" cy="294" rx="12" ry="7" fill="#264B37" stroke="#352018" stroke-width="4"/>
+    <circle cx="138" cy="292" r="2.5" fill="#352018"/>
+    <circle cx="180" cy="298" r="2.5" fill="#352018"/>
+  </g>
+
+  <!-- Three Katoris (Sambar, Coconut Chutney, Tomato Chutney) Top Row -->
+  <g>
+    <!-- Sambar Katori -->
+    <circle cx="160" cy="144" r="38" fill="#FAF2DC" stroke="#352018" stroke-width="5"/>
+    <circle cx="160" cy="144" r="29" fill="#DDA72C" stroke="#352018" stroke-width="3.5"/>
+    <circle cx="152" cy="138" r="4" fill="#A32926"/>
+    <path d="M162 148 Q168 140 174 146" stroke="#264B37" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Coconut Chutney -->
+    <circle cx="246" cy="126" r="36" fill="#FAF2DC" stroke="#352018" stroke-width="5"/>
+    <circle cx="246" cy="126" r="27" fill="#F4E4BE" stroke="#352018" stroke-width="3.5"/>
+    <circle cx="242" cy="122" r="3" fill="#352018"/>
+    <circle cx="252" cy="130" r="2.5" fill="#352018"/>
+    <path d="M236 132 Q244 128 248 134" stroke="#264B37" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Kara Chutney -->
+    <circle cx="326" cy="122" r="34" fill="#FAF2DC" stroke="#352018" stroke-width="5"/>
+    <circle cx="326" cy="122" r="25" fill="#A32926" stroke="#352018" stroke-width="3.5"/>
+    <circle cx="322" cy="118" r="3" fill="#DDA72C"/>
+    <circle cx="332" cy="126" r="2.5" fill="#F4E4BE"/>
+  </g>
+</svg>

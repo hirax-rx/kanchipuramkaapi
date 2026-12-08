@@ -1,0 +1,1931 @@
+/* ==========================================================================
+   Kanchipuram Kaapi — Retro Tamil Nadu Poster Stylesheet
+   Palette: Rice Cream #F4E4BE | Kumkum Red #A32926 | Turmeric Yellow #DDA72C
+            Banana Leaf Green #264B37 | Coffee Brown #352018
+   ========================================================================== */
+
+:root {
+  --cream: #F4E4BE;
+  --ivory: #FAF2DC;
+  --red: #A32926;
+  --yellow: #DDA72C;
+  --green: #264B37;
+  --brown: #352018;
+  --ink: #24140E;
+
+  --font-display: 'Poppins', sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Poppins', sans-serif;
+
+  --border-thick: 3px solid var(--brown);
+  --shadow-hard: 6px 6px 0 var(--brown);
+  --shadow-hard-lg: 10px 10px 0 var(--brown);
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--brown);
+  background-color: var(--cream);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+h1, h2, h3, p, ul, figure, blockquote {
+  margin: 0;
+}
+
+[lang="ta"] {
+  font-family: var(--font-tamil);
+}
+
+/* Accessibility & Focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  padding: 12px 20px;
+  background: var(--brown);
+  color: var(--cream);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1260px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* Decorative Kanchipuram Silk Border Strip */
+.silk-strip {
+  width: 100%;
+  height: 20px;
+  background-color: var(--brown);
+  background-image: url('../assets/illustrations/silk-border.svg');
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  border-bottom: 2px solid var(--brown);
+}
+
+/* Utility Text Colors */
+.text-yellow {
+  color: var(--yellow);
+}
+
+.text-red {
+  color: var(--red);
+}
+
+.text-cream {
+  color: var(--cream);
+}
+
+/* Buttons — Hard Retro Poster Style */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 12px 24px;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border: var(--border-thick);
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: var(--shadow-hard);
+  transition: transform 160ms var(--ease-snappy), box-shadow 160ms var(--ease-snappy), background-color 160ms ease;
+}
+
+.btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--brown);
+}
+
+.btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--brown);
+}
+
+.btn-primary,
+.btn-red {
+  background-color: var(--red);
+  color: var(--cream);
+}
+
+.btn-primary:hover,
+.btn-red:hover {
+  background-color: #8E211E;
+}
+
+.btn-yellow {
+  background-color: var(--yellow);
+  color: var(--brown);
+}
+
+.btn-yellow:hover {
+  background-color: #EBB53B;
+}
+
+.btn-cream {
+  background-color: var(--cream);
+  color: var(--brown);
+}
+
+.btn-cream:hover {
+  background-color: var(--ivory);
+}
+
+.btn-secondary {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.btn-outline {
+  background-color: var(--ivory);
+  color: var(--brown);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* ==========================================================================
+   1. Sticky Header, Official Logo Lockup & Navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--cream);
+  border-bottom: var(--border-thick);
+}
+
+.header-inner {
+  max-width: 1260px;
+  margin-inline: auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--brown);
+  background-color: #0E0B09;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--brown);
+  white-space: nowrap;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brown);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding-block: 4px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms var(--ease-snappy);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: var(--border-thick);
+  border-radius: 2px;
+  background-color: var(--ivory);
+  color: var(--brown);
+  box-shadow: 3px 3px 0 var(--brown);
+  transition: transform 160ms var(--ease-snappy), background-color 160ms ease;
+}
+
+.icon-btn:hover {
+  background-color: var(--yellow);
+  transform: translate(-1px, -1px);
+}
+
+.btn-nav-cta {
+  min-height: 42px;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  box-shadow: 4px 4px 0 var(--brown);
+}
+
+.hamburger-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  background-color: var(--yellow);
+  border: var(--border-thick);
+  border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--brown);
+  cursor: pointer;
+}
+
+.hamburger-line {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: var(--brown);
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+
+.hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  background-color: var(--cream);
+  border-top: var(--border-thick);
+  padding: 20px 24px 28px;
+}
+
+.mobile-drawer[hidden] {
+  display: none;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--brown);
+  background-color: var(--ivory);
+  border: 2px solid var(--brown);
+}
+
+.tamil-inline {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--red);
+}
+
+.mobile-drawer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   2. Hero Section (Kumkum Red Poster Canvas)
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background-color: var(--red);
+  color: var(--cream);
+  padding: 56px 0 72px;
+  background-image: radial-gradient(rgba(53, 32, 24, 0.14) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+  border-bottom: var(--border-thick);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.tamil-kicker {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--yellow);
+  letter-spacing: 0.02em;
+}
+
+.hero-headline {
+  font-size: clamp(3rem, 6.8vw, 6rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.hero-line {
+  display: block;
+}
+
+.hero-accent-word {
+  color: var(--yellow);
+  text-shadow: 5px 5px 0 var(--brown);
+}
+
+.hero-tamil-line {
+  margin-top: 20px;
+  font-size: clamp(1.2rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  color: var(--ivory);
+}
+
+.hero-subcopy {
+  margin-top: 12px;
+  max-width: 52ch;
+  font-size: 1.05rem;
+  color: var(--cream);
+}
+
+.hero-cta-row {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Hero Visual Composition */
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-poster-frame {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  padding: 20px 12px 12px;
+}
+
+.hero-illustration {
+  width: 100%;
+  filter: drop-shadow(8px 10px 0 rgba(53, 32, 24, 0.35));
+}
+
+.hero-steam {
+  position: absolute;
+  top: -12px;
+  left: 52%;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 92px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.steam-path {
+  animation: steamRise 3.2s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.steam-2 {
+  animation-delay: 0.6s;
+}
+
+.steam-3 {
+  animation-delay: 1.2s;
+}
+
+.hero-photo-inset {
+  position: absolute;
+  bottom: 18px;
+  left: -10px;
+  width: 126px;
+  padding: 6px;
+  background-color: var(--ivory);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  transform: rotate(-5deg);
+  z-index: 4;
+}
+
+.hero-photo-inset img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  border: 2px solid var(--brown);
+}
+
+.hero-photo-inset span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: var(--brown);
+}
+
+.hero-stamp {
+  position: absolute;
+  bottom: 12px;
+  right: 4px;
+  background-color: var(--green);
+  color: var(--cream);
+  border: var(--border-thick);
+  box-shadow: 5px 5px 0 var(--brown);
+  padding: 10px 16px;
+  transform: rotate(4deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+  z-index: 4;
+}
+
+.stamp-title {
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.stamp-sub {
+  font-size: 0.8rem;
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   3. Continuous Scrolling Marquee
+   ========================================================================== */
+.marquee-band {
+  background-color: var(--brown);
+  color: var(--yellow);
+  border-bottom: var(--border-thick);
+  overflow: hidden;
+  padding-block: 14px;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-band:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-right: 28px;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.marquee-star {
+  color: var(--cream);
+}
+
+/* ==========================================================================
+   4. About Section (Rice Cream Editorial + Real Storefront Photo)
+   ========================================================================== */
+.about-section {
+  background-color: var(--cream);
+  color: var(--brown);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.section-tamil {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.section-headline {
+  font-size: clamp(2.25rem, 4.8vw, 4.1rem);
+  font-weight: 900;
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.about-lead {
+  margin-top: 22px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--brown);
+}
+
+.about-body {
+  margin-top: 14px;
+  font-size: 1rem;
+  color: var(--ink);
+  max-width: 58ch;
+}
+
+.about-facts {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.fact-block {
+  padding: 14px 16px;
+  background-color: var(--ivory);
+  border: var(--border-thick);
+  box-shadow: 4px 4px 0 var(--brown);
+}
+
+.fact-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--red);
+}
+
+.fact-value {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--brown);
+}
+
+.about-artwork {
+  position: relative;
+}
+
+.poster-card {
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+  padding: 22px;
+}
+
+.poster-card-green {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.poster-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid rgba(244, 228, 190, 0.35);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--yellow);
+}
+
+.about-photo-frame {
+  border: var(--border-thick);
+  background-color: var(--ivory);
+  padding: 6px;
+}
+
+.about-real-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.about-illustration-strip {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.about-mini-svg {
+  width: 124px;
+  flex-shrink: 0;
+  background-color: var(--cream);
+  border: 2px solid var(--brown);
+  padding: 6px;
+}
+
+.poster-card-caption {
+  font-size: 0.94rem;
+  color: var(--cream);
+}
+
+.about-kolam-accent {
+  position: absolute;
+  top: -28px;
+  right: -20px;
+  width: 84px;
+  height: 84px;
+  background-color: var(--yellow);
+  border: var(--border-thick);
+  padding: 6px;
+  box-shadow: 4px 4px 0 var(--brown);
+}
+
+/* ==========================================================================
+   5. Cultural Illustration Section (Banana Leaf Green Retro Ad)
+   ========================================================================== */
+.culture-section {
+  background-color: var(--green);
+  color: var(--cream);
+  border-bottom: var(--border-thick);
+}
+
+.culture-grid {
+  padding-block: 76px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.culture-poster-wrap {
+  max-width: 420px;
+  margin-inline: auto;
+  padding: 14px;
+  background-color: var(--red);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+}
+
+.culture-server-img {
+  width: 100%;
+}
+
+.culture-kolam-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.culture-kolam-icon {
+  width: 58px;
+  height: 58px;
+  background-color: var(--cream);
+  border: var(--border-thick);
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.culture-tamil-badge {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+.culture-headline {
+  font-size: clamp(2.8rem, 5.8vw, 5rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.culture-desc {
+  margin-top: 20px;
+  max-width: 54ch;
+  font-size: 1.05rem;
+  color: var(--cream);
+}
+
+.culture-pillars {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 18px;
+  background-color: rgba(53, 32, 24, 0.35);
+  border: 2px solid var(--yellow);
+}
+
+.pillar-index {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--yellow);
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.pillar-item h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ivory);
+}
+
+.pillar-item p {
+  margin-top: 2px;
+  font-size: 0.92rem;
+  color: var(--cream);
+}
+
+/* ==========================================================================
+   6. Menu Showcase Section (Turmeric Yellow — Real Photos + SVG + Prices)
+   ========================================================================== */
+.menu-section {
+  background-color: var(--yellow);
+  color: var(--brown);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.menu-header {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: end;
+}
+
+.menu-header-note p {
+  margin-bottom: 16px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--brown);
+}
+
+.menu-filters {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-tab {
+  min-height: 44px;
+  padding: 10px 20px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brown);
+  background-color: var(--cream);
+  border: var(--border-thick);
+  border-radius: 2px;
+  box-shadow: 4px 4px 0 var(--brown);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 150ms var(--ease-snappy), background-color 150ms ease, color 150ms ease;
+}
+
+.filter-tab:hover {
+  transform: translate(-1px, -1px);
+  background-color: var(--ivory);
+}
+
+.filter-tab.is-active {
+  background-color: var(--brown);
+  color: var(--yellow);
+}
+
+.menu-showcase-list {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.menu-band {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  align-items: center;
+  gap: 34px;
+  padding: 28px 32px;
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+}
+
+.menu-band[hidden] {
+  display: none;
+}
+
+.menu-band-reverse {
+  grid-template-columns: 1fr 330px;
+}
+
+.menu-band-reverse .menu-band-media {
+  order: 2;
+}
+
+.menu-band-reverse .menu-band-body {
+  order: 1;
+}
+
+.menu-band-cream {
+  background-color: var(--cream);
+  color: var(--brown);
+}
+
+.menu-band-red {
+  background-color: var(--red);
+  color: var(--cream);
+}
+
+.menu-band-green {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.menu-dual-media {
+  position: relative;
+  padding: 8px;
+  background-color: var(--ivory);
+  border: var(--border-thick);
+  box-shadow: 5px 5px 0 var(--brown);
+}
+
+.menu-real-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 2px solid var(--brown);
+}
+
+.menu-svg-badge {
+  position: absolute;
+  right: -14px;
+  bottom: -14px;
+  width: 88px;
+  height: 76px;
+  padding: 5px;
+  background-color: var(--yellow);
+  border: var(--border-thick);
+  box-shadow: 4px 4px 0 var(--brown);
+  object-fit: contain;
+  transition: transform 240ms var(--ease-snappy);
+}
+
+.menu-band:hover .menu-svg-badge {
+  transform: scale(1.06) rotate(-4deg);
+}
+
+.menu-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.menu-band-red .menu-meta,
+.menu-band-green .menu-meta {
+  color: var(--yellow);
+}
+
+.menu-band-cream .menu-meta {
+  color: var(--red);
+}
+
+.menu-dish-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.menu-dish-desc {
+  margin-top: 12px;
+  max-width: 58ch;
+  font-size: 0.98rem;
+}
+
+.menu-price-grid {
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
+  border-top: 2px solid rgba(53, 32, 24, 0.25);
+  padding-top: 14px;
+}
+
+.menu-price-grid li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-bottom: 1px dashed rgba(53, 32, 24, 0.25);
+  padding-bottom: 6px;
+}
+
+.menu-price-grid strong {
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.menu-price-light {
+  border-top-color: rgba(244, 228, 190, 0.35);
+}
+
+.menu-price-light li {
+  border-bottom-color: rgba(244, 228, 190, 0.25);
+}
+
+.menu-price-light strong {
+  color: var(--yellow);
+}
+
+/* ==========================================================================
+   7. Verified Customer Reviews Section (Rice Cream)
+   ========================================================================== */
+.reviews-section {
+  background-color: var(--cream);
+  color: var(--brown);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.reviews-header {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.rating-summary-box {
+  padding: 20px 24px;
+  background-color: var(--ivory);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rating-score-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rating-number {
+  font-size: 2.6rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--red);
+  font-variant-numeric: tabular-nums;
+}
+
+.rating-stars {
+  display: block;
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  color: var(--brown);
+}
+
+.rating-source {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--brown);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 24px;
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+}
+
+.review-card-cream {
+  background-color: var(--ivory);
+  color: var(--brown);
+}
+
+.review-card-green {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.review-card-yellow {
+  background-color: var(--yellow);
+  color: var(--brown);
+}
+
+.review-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid currentColor;
+}
+
+.review-stars {
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+}
+
+.review-badge {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.review-quote {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.review-author {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.88rem;
+}
+
+.review-author strong {
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+/* ==========================================================================
+   8. Gallery Section (Coffee Brown — Mixed Shop Photos & Illustrations)
+   ========================================================================== */
+.gallery-section {
+  background-color: var(--brown);
+  color: var(--cream);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.gallery-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.gallery-intro {
+  font-size: 1rem;
+  color: var(--cream);
+  margin-bottom: 18px;
+}
+
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery-collage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gallery-frame {
+  border: 3px solid var(--cream);
+  background-color: var(--ivory);
+  color: var(--brown);
+  box-shadow: 7px 7px 0 var(--yellow);
+  transition: transform 200ms var(--ease-snappy);
+}
+
+.gallery-frame[hidden] {
+  display: none;
+}
+
+.gallery-frame:hover {
+  transform: translate(-3px, -3px);
+}
+
+.gallery-tall {
+  grid-row: span 2;
+}
+
+.gallery-wide {
+  grid-column: span 2;
+}
+
+.gallery-trigger {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+}
+
+.gallery-photo-box {
+  flex: 1;
+  width: 100%;
+  min-height: 220px;
+  overflow: hidden;
+  border-bottom: 3px solid var(--brown);
+  background-color: var(--ink);
+}
+
+.gallery-photo-box img {
+  width: 100%;
+  height: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  transition: transform 260ms var(--ease-snappy);
+}
+
+.gallery-frame:hover .gallery-photo-box img {
+  transform: scale(1.04);
+}
+
+.gallery-art-box {
+  flex: 1;
+  width: 100%;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid var(--brown);
+}
+
+.gallery-art-box img {
+  max-height: 240px;
+  width: auto;
+  object-fit: contain;
+}
+
+.gallery-tall .gallery-art-box img {
+  max-height: 430px;
+}
+
+.bg-red {
+  background-color: var(--red);
+}
+
+.bg-yellow {
+  background-color: var(--yellow);
+}
+
+.bg-cream {
+  background-color: var(--cream);
+}
+
+.bg-green {
+  background-color: var(--green);
+}
+
+.gallery-caption {
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background-color: var(--ivory);
+}
+
+.gallery-tag {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--red);
+  letter-spacing: 0.03em;
+}
+
+.gallery-caption strong {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--brown);
+}
+
+/* ==========================================================================
+   9. Instagram Section (@kanchipuramkaapi)
+   ========================================================================== */
+.instagram-section {
+  background-color: var(--red);
+  color: var(--cream);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.instagram-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.instagram-lead {
+  margin-top: 18px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ivory);
+}
+
+.instagram-sub {
+  margin-top: 8px;
+  margin-bottom: 26px;
+  font-size: 1rem;
+  color: var(--cream);
+}
+
+.instagram-collage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.insta-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  background-color: var(--cream);
+  color: var(--brown);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  text-decoration: none;
+  transition: transform 180ms var(--ease-snappy), box-shadow 180ms var(--ease-snappy);
+}
+
+.insta-tile:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--brown);
+}
+
+.insta-tile img {
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+}
+
+.insta-photo-tile img {
+  object-fit: cover;
+  border: 2px solid var(--brown);
+}
+
+.insta-tile-1 {
+  grid-row: span 2;
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.insta-tile-1 img {
+  height: 100%;
+  max-height: 360px;
+}
+
+.insta-tile-2 {
+  background-color: var(--yellow);
+}
+
+.insta-tile-3 {
+  background-color: var(--cream);
+}
+
+.insta-handle,
+.insta-tamil {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   10. Visit Us Section (Rice Cream)
+   ========================================================================== */
+.visit-section {
+  background-color: var(--cream);
+  color: var(--brown);
+  padding: 84px 0;
+  border-bottom: var(--border-thick);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.visit-card {
+  margin-top: 26px;
+  padding: 28px;
+  background-color: var(--ivory);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+}
+
+.visit-brand-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid rgba(53, 32, 24, 0.16);
+}
+
+.visit-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid var(--brown);
+  background-color: #0E0B09;
+  flex-shrink: 0;
+}
+
+.visit-row {
+  padding-block: 14px;
+  border-bottom: 2px solid rgba(53, 32, 24, 0.16);
+}
+
+.visit-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--red);
+  margin-bottom: 4px;
+}
+
+.visit-value {
+  font-size: 1.02rem;
+  color: var(--brown);
+}
+
+.visit-actions {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.copy-feedback {
+  margin-top: 10px;
+  min-height: 22px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.gopuram-poster {
+  max-width: 400px;
+  margin-inline: auto;
+  padding: 22px;
+  background-color: var(--red);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+  text-align: center;
+}
+
+.gopuram-img {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.gopuram-banner {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background-color: var(--yellow);
+  color: var(--brown);
+  border: var(--border-thick);
+  font-size: 0.95rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   11. Oversized Graphic Poster Footer (Banana Leaf Green)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.footer-inner {
+  padding-block: 56px 40px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid var(--yellow);
+  background-color: #0E0B09;
+  box-shadow: 4px 4px 0 var(--brown);
+  flex-shrink: 0;
+}
+
+.footer-tamil {
+  font-size: clamp(1.25rem, 2.6vw, 1.85rem);
+  font-weight: 800;
+  color: var(--yellow);
+}
+
+.footer-wordmark {
+  margin-top: 2px;
+  font-size: clamp(2rem, 4.6vw, 3.6rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--cream);
+  text-shadow: 4px 4px 0 var(--brown);
+}
+
+.footer-location {
+  margin-top: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ivory);
+}
+
+.footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.footer-heading {
+  font-size: 0.85rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--yellow);
+  margin-bottom: 12px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-list a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.footer-list a:hover {
+  color: var(--yellow);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  background-color: var(--brown);
+  color: var(--cream);
+  padding-block: 16px;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Lightbox Modal
+   ========================================================================== */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: rgba(36, 20, 14, 0.88);
+}
+
+.lightbox-backdrop[hidden] {
+  display: none;
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--cream);
+  color: var(--brown);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--red);
+  color: var(--cream);
+  border: var(--border-thick);
+  font-size: 1.1rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.lightbox-media {
+  padding: 36px 24px 24px;
+  background-color: var(--ivory);
+  border-bottom: var(--border-thick);
+  display: flex;
+  justify-content: center;
+}
+
+.lightbox-media img {
+  max-height: 380px;
+  width: auto;
+  object-fit: contain;
+}
+
+.lightbox-content {
+  padding: 20px 24px;
+}
+
+.lightbox-title {
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+.lightbox-caption {
+  margin-top: 6px;
+  font-size: 0.98rem;
+}
+
+/* ==========================================================================
+   Animations & Scroll Reveals (Safe Graceful Degradation)
+   ========================================================================== */
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes steamRise {
+  0%, 100% {
+    transform: translateY(4px) scaleY(0.95);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-10px) scaleY(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.float-gentle {
+  animation: floatGentle 4.8s ease-in-out infinite;
+}
+
+.js-ready .hero-stagger {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: heroEnter 600ms var(--ease-snappy) forwards;
+}
+
+.js-ready .hero-stagger:nth-child(1) { animation-delay: 40ms; }
+.js-ready .hero-stagger:nth-child(2) { animation-delay: 110ms; }
+.js-ready .hero-stagger:nth-child(3) { animation-delay: 180ms; }
+.js-ready .hero-stagger:nth-child(4) { animation-delay: 240ms; }
+.js-ready .hero-stagger:nth-child(5) { animation-delay: 300ms; }
+.js-ready .hero-visual.hero-stagger { animation-delay: 160ms; }
+
+@keyframes heroEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.js-ready .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 520ms var(--ease-snappy), transform 520ms var(--ease-snappy);
+}
+
+.js-ready .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track,
+  .steam-path,
+  .float-gentle,
+  .js-ready .hero-stagger {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .js-ready .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Tablet & Mobile)
+   ========================================================================== */
+@media (max-width: 1060px) {
+  .desktop-nav,
+  .btn-nav-cta {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .culture-grid,
+  .menu-header,
+  .reviews-header,
+  .gallery-header,
+  .instagram-grid,
+  .visit-grid,
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-band,
+  .menu-band-reverse {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .menu-band-reverse .menu-band-media,
+  .menu-band-reverse .menu-band-body {
+    order: initial;
+  }
+
+  .gallery-collage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-tall,
+  .gallery-wide {
+    grid-row: auto;
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .container,
+  .header-inner {
+    padding-inline: 16px;
+  }
+
+  .brand-wordmark {
+    font-size: 0.95rem;
+  }
+
+  .silk-strip {
+    height: 14px;
+  }
+
+  .hero-section {
+    padding: 36px 0 48px;
+  }
+
+  .hero-photo-inset {
+    left: 0;
+    bottom: 8px;
+    width: 104px;
+  }
+
+  .hero-photo-inset img {
+    height: 90px;
+  }
+
+  .about-section,
+  .culture-grid,
+  .menu-section,
+  .reviews-section,
+  .gallery-section,
+  .instagram-section,
+  .visit-section {
+    padding-block: 56px;
+  }
+
+  .about-facts,
+  .menu-price-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-illustration-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-kolam-accent {
+    top: -18px;
+    right: -8px;
+    width: 64px;
+    height: 64px;
+  }
+
+  .gallery-collage,
+  .instagram-collage,
+  .footer-links-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .insta-tile-1 {
+    grid-row: auto;
+  }
+
+  .footer-logo-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-cta-row .btn,
+  .visit-actions .btn {
+    width: 100%;
+  }
+}
